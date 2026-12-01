@@ -9947,5 +9947,137 @@
     "added_xml_tags": [],
     "removed_xml_tags": [],
     "changed_components": []
+  },
+  {
+    "from": "2.1.332",
+    "to": "2.1.333",
+    "added_h1_sections": [
+      "agent_prompts",
+      "system_message"
+    ],
+    "removed_h1_sections": [
+      "executing_actions_with_care",
+      "text_output_does_not_apply_to_tool_calls"
+    ],
+    "added_subsections": {
+      "system_prompt": [
+        "Context management",
+        "Environment",
+        "Harness",
+        "Memory",
+        "Session-specific guidance"
+      ]
+    },
+    "removed_subsections": {
+      "system_prompt": [
+        "Doing tasks",
+        "System"
+      ]
+    },
+    "reordered_h1s": [],
+    "added_tools": [
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "DeferredToolPlaceholder",
+      "EnterWorktree",
+      "ExitWorktree",
+      "ListAgents",
+      "Monitor",
+      "NotebookEdit",
+      "ReportFindings",
+      "SendMessage",
+      "TaskStop",
+      "WebFetch",
+      "WebSearch",
+      "Workflow"
+    ],
+    "removed_tools": [
+      "Glob",
+      "Grep"
+    ],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 171,
+        "to_chars": 713,
+        "delta": 542
+      },
+      {
+        "component": "tools/Agent/prose",
+        "from_chars": 1635,
+        "to_chars": 512,
+        "delta": -1123
+      },
+      {
+        "component": "tools/Bash/prose",
+        "from_chars": 998,
+        "to_chars": 1276,
+        "delta": 278
+      },
+      {
+        "component": "tools/Edit/prose",
+        "from_chars": 1103,
+        "to_chars": 369,
+        "delta": -734
+      },
+      {
+        "component": "tools/Read/prose",
+        "from_chars": 1641,
+        "to_chars": 799,
+        "delta": -842
+      },
+      {
+        "component": "tools/Read/schema",
+        "from_chars": 912,
+        "to_chars": 1270,
+        "delta": 358
+      },
+      {
+        "component": "tools/ScheduleWakeup/prose",
+        "from_chars": 660,
+        "to_chars": 1663,
+        "delta": 1003
+      },
+      {
+        "component": "tools/Skill/prose",
+        "from_chars": 1324,
+        "to_chars": 1426,
+        "delta": 102
+      },
+      {
+        "component": "tools/ToolSearch/prose",
+        "from_chars": 968,
+        "to_chars": 967,
+        "delta": -1
+      },
+      {
+        "component": "tools/ToolSearch/schema",
+        "from_chars": 505,
+        "to_chars": 486,
+        "delta": -19
+      },
+      {
+        "component": "tools/Write/prose",
+        "from_chars": 628,
+        "to_chars": 250,
+        "delta": -378
+      },
+      {
+        "component": "user_message/actual_prompt",
+        "from_chars": 102,
+        "to_chars": 68,
+        "delta": -34
+      },
+      {
+        "component": "user_message/system_reminder/0",
+        "from_chars": 487,
+        "to_chars": 579,
+        "delta": 92
+      }
+    ]
   }
 ]
