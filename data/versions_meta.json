@@ -2148,5 +2148,10 @@
     "version": "2.1.333",
     "release_date": "2026-11-30",
     "sha": "d3171e840d16bfb54b5e41cf99647dcf63833057"
+  },
+  {
+    "version": "2.1.334",
+    "release_date": "2026-12-01",
+    "sha": "2f1c1b7cf69d9f809ecd80519127242a2f2c0a68"
   }
 ]
