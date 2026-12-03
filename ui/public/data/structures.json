@@ -62808,5 +62808,217 @@
         "total_chars": 689
       }
     ]
+  },
+  "2.1.335": {
+    "user_message": [
+      {
+        "key": "system_reminder/0",
+        "kind": "system_reminder",
+        "index": 0,
+        "char_count": 579
+      }
+    ],
+    "system_prompt": [
+      {
+        "title": "System Prompt",
+        "char_count": 716
+      },
+      {
+        "title": "Harness",
+        "char_count": 2772
+      },
+      {
+        "title": "Session-specific guidance",
+        "char_count": 164
+      },
+      {
+        "title": "Memory",
+        "char_count": 2037
+      },
+      {
+        "title": "Environment",
+        "char_count": 621
+      },
+      {
+        "title": "Context management",
+        "char_count": 827
+      }
+    ],
+    "system_message": [
+      {
+        "title": "System Message",
+        "char_count": 16
+      },
+      {
+        "title": "Environment",
+        "char_count": 9213
+      }
+    ],
+    "agent_prompts": [
+      {
+        "title": "Agent Prompts",
+        "char_count": 330
+      },
+      {
+        "title": "claude",
+        "char_count": 3881
+      },
+      {
+        "title": "Explore",
+        "char_count": 3992
+      },
+      {
+        "title": "general-purpose",
+        "char_count": 3491
+      },
+      {
+        "title": "Plan",
+        "char_count": 4305
+      },
+      {
+        "title": "statusline-setup",
+        "char_count": 15041
+      }
+    ],
+    "tools": [
+      {
+        "title": "Agent",
+        "prose_chars": 512,
+        "schema_chars": 0,
+        "total_chars": 512
+      },
+      {
+        "title": "Bash",
+        "prose_chars": 1276,
+        "schema_chars": 0,
+        "total_chars": 1276
+      },
+      {
+        "title": "CronCreate",
+        "prose_chars": 285,
+        "schema_chars": 0,
+        "total_chars": 285
+      },
+      {
+        "title": "CronDelete",
+        "prose_chars": 182,
+        "schema_chars": 265,
+        "total_chars": 447
+      },
+      {
+        "title": "CronList",
+        "prose_chars": 119,
+        "schema_chars": 136,
+        "total_chars": 255
+      },
+      {
+        "title": "DeferredToolPlaceholder",
+        "prose_chars": 111,
+        "schema_chars": 42,
+        "total_chars": 153
+      },
+      {
+        "title": "Edit",
+        "prose_chars": 369,
+        "schema_chars": 710,
+        "total_chars": 1079
+      },
+      {
+        "title": "EnterWorktree",
+        "prose_chars": 250,
+        "schema_chars": 0,
+        "total_chars": 250
+      },
+      {
+        "title": "ExitWorktree",
+        "prose_chars": 123,
+        "schema_chars": 0,
+        "total_chars": 123
+      },
+      {
+        "title": "ListAgents",
+        "prose_chars": 1448,
+        "schema_chars": 597,
+        "total_chars": 2045
+      },
+      {
+        "title": "Monitor",
+        "prose_chars": 6369,
+        "schema_chars": 1369,
+        "total_chars": 7738
+      },
+      {
+        "title": "NotebookEdit",
+        "prose_chars": 636,
+        "schema_chars": 1187,
+        "total_chars": 1823
+      },
+      {
+        "title": "Read",
+        "prose_chars": 799,
+        "schema_chars": 1270,
+        "total_chars": 2069
+      },
+      {
+        "title": "ReportFindings",
+        "prose_chars": 593,
+        "schema_chars": 2762,
+        "total_chars": 3355
+      },
+      {
+        "title": "ScheduleWakeup",
+        "prose_chars": 1663,
+        "schema_chars": 0,
+        "total_chars": 1663
+      },
+      {
+        "title": "SendMessage",
+        "prose_chars": 14,
+        "schema_chars": 0,
+        "total_chars": 14
+      },
+      {
+        "title": "Skill",
+        "prose_chars": 1426,
+        "schema_chars": 413,
+        "total_chars": 1839
+      },
+      {
+        "title": "TaskStop",
+        "prose_chars": 376,
+        "schema_chars": 440,
+        "total_chars": 816
+      },
+      {
+        "title": "ToolSearch",
+        "prose_chars": 967,
+        "schema_chars": 486,
+        "total_chars": 1453
+      },
+      {
+        "title": "WebFetch",
+        "prose_chars": 482,
+        "schema_chars": 696,
+        "total_chars": 1178
+      },
+      {
+        "title": "WebSearch",
+        "prose_chars": 348,
+        "schema_chars": 639,
+        "total_chars": 987
+      },
+      {
+        "title": "Workflow",
+        "prose_chars": 3509,
+        "schema_chars": 2309,
+        "total_chars": 5818
+      },
+      {
+        "title": "Write",
+        "prose_chars": 250,
+        "schema_chars": 439,
+        "total_chars": 689
+      }
+    ]
   }
 }
