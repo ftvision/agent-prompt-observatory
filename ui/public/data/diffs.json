@@ -10293,5 +10293,161 @@
         "delta": 0
       }
     ]
+  },
+  {
+    "from": "2.1.337",
+    "to": "2.1.339",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3994,
+        "to_chars": 3992,
+        "delta": -2
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4307,
+        "to_chars": 4305,
+        "delta": -2
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3883,
+        "to_chars": 3881,
+        "delta": -2
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3493,
+        "to_chars": 3491,
+        "delta": -2
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15100,
+        "to_chars": 15098,
+        "delta": -2
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 716,
+        "to_chars": 716,
+        "delta": 0
+      }
+    ]
+  },
+  {
+    "from": "2.1.339",
+    "to": "2.1.340",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3992,
+        "to_chars": 3996,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4305,
+        "to_chars": 4309,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3881,
+        "to_chars": 3885,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3491,
+        "to_chars": 3495,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15098,
+        "to_chars": 15102,
+        "delta": 4
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 716,
+        "to_chars": 713,
+        "delta": -3
+      }
+    ]
+  },
+  {
+    "from": "2.1.340",
+    "to": "2.1.341",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3996,
+        "to_chars": 3996,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4309,
+        "to_chars": 4309,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3885,
+        "to_chars": 3885,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3495,
+        "to_chars": 3495,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15102,
+        "to_chars": 15102,
+        "delta": 0
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 713,
+        "to_chars": 716,
+        "delta": 3
+      }
+    ]
   }
 ]
