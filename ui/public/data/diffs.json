@@ -10449,5 +10449,167 @@
         "delta": 3
       }
     ]
+  },
+  {
+    "from": "2.1.341",
+    "to": "2.1.345",
+    "added_h1_sections": [
+      "other_prompts"
+    ],
+    "removed_h1_sections": [],
+    "added_subsections": {
+      "agent_prompts": [
+        "claude-code-guide"
+      ]
+    },
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [
+      "AskUserQuestion",
+      "EnterPlanMode",
+      "ExitPlanMode"
+    ],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3996,
+        "to_chars": 3992,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4309,
+        "to_chars": 4305,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3885,
+        "to_chars": 3881,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3495,
+        "to_chars": 3491,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15102,
+        "to_chars": 15098,
+        "delta": -4
+      },
+      {
+        "component": "system_message/Environment",
+        "from_chars": 9213,
+        "to_chars": 10897,
+        "delta": 1684
+      },
+      {
+        "component": "system_prompt/Session-specific guidance",
+        "from_chars": 164,
+        "to_chars": 423,
+        "delta": 259
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 716,
+        "to_chars": 705,
+        "delta": -11
+      },
+      {
+        "component": "tools/Bash/prose",
+        "from_chars": 1276,
+        "to_chars": 894,
+        "delta": -382
+      },
+      {
+        "component": "tools/Monitor/prose",
+        "from_chars": 6369,
+        "to_chars": 6369,
+        "delta": 0
+      },
+      {
+        "component": "tools/Monitor/schema",
+        "from_chars": 1369,
+        "to_chars": 1371,
+        "delta": 2
+      },
+      {
+        "component": "tools/Workflow/prose",
+        "from_chars": 3509,
+        "to_chars": 3471,
+        "delta": -38
+      }
+    ]
+  },
+  {
+    "from": "2.1.345",
+    "to": "2.1.346",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3992,
+        "to_chars": 3988,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4305,
+        "to_chars": 4301,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3881,
+        "to_chars": 3877,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 29709,
+        "to_chars": 29710,
+        "delta": 1
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3491,
+        "to_chars": 3487,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15098,
+        "to_chars": 15094,
+        "delta": -4
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 705,
+        "to_chars": 705,
+        "delta": 0
+      },
+      {
+        "component": "tools/Bash/prose",
+        "from_chars": 894,
+        "to_chars": 902,
+        "delta": 8
+      }
+    ]
   }
 ]

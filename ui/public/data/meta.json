@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T06:01:11.292044+00:00",
-  "total_versions": 487,
+  "generated_at": "2026-12-12T06:01:01.400321+00:00",
+  "total_versions": 489,
   "versions": [
     {
       "version": "1.0.0",
@@ -1949,6 +1949,14 @@
     {
       "version": "2.1.341",
       "release_date": "2026-12-09"
+    },
+    {
+      "version": "2.1.345",
+      "release_date": "2026-12-10"
+    },
+    {
+      "version": "2.1.346",
+      "release_date": "2026-12-11"
     }
   ],
   "top_level_titles": {
@@ -1959,6 +1967,7 @@
     "text_output_does_not_apply_to_tool_calls": "Text output (does not apply to tool calls)",
     "harness": "Harness",
     "system_message": "System Message",
-    "agent_prompts": "Agent Prompts"
+    "agent_prompts": "Agent Prompts",
+    "other_prompts": "Other Prompts"
   }
 }
