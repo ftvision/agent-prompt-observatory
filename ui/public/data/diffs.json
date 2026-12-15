@@ -10611,5 +10611,77 @@
         "delta": 8
       }
     ]
+  },
+  {
+    "from": "2.1.346",
+    "to": "2.1.347",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [
+      "McpTaskCheck"
+    ],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3988,
+        "to_chars": 3992,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4301,
+        "to_chars": 4305,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3877,
+        "to_chars": 3881,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 29710,
+        "to_chars": 29714,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3487,
+        "to_chars": 3491,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15094,
+        "to_chars": 15098,
+        "delta": 4
+      },
+      {
+        "component": "system_message/Environment",
+        "from_chars": 10897,
+        "to_chars": 11091,
+        "delta": 194
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 705,
+        "to_chars": 705,
+        "delta": 0
+      },
+      {
+        "component": "tools/Read/prose",
+        "from_chars": 799,
+        "to_chars": 793,
+        "delta": -6
+      }
+    ]
   }
 ]
