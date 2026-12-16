@@ -9649,12 +9649,12 @@
     "added_h1_sections": [],
     "removed_h1_sections": [],
     "added_subsections": {
-      "executing_actions_with_care": [
-        "Tone and style"
-      ],
       "system_prompt": [
         "Doing tasks",
         "System"
+      ],
+      "executing_actions_with_care": [
+        "Tone and style"
       ]
     },
     "removed_subsections": {},
@@ -10681,6 +10681,76 @@
         "from_chars": 799,
         "to_chars": 793,
         "delta": -6
+      }
+    ]
+  },
+  {
+    "from": "2.1.347",
+    "to": "2.1.348",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3992,
+        "to_chars": 3992,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4305,
+        "to_chars": 4305,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3881,
+        "to_chars": 3881,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 29714,
+        "to_chars": 29882,
+        "delta": 168
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3491,
+        "to_chars": 3491,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15098,
+        "to_chars": 15098,
+        "delta": 0
+      },
+      {
+        "component": "system_message/Environment",
+        "from_chars": 11091,
+        "to_chars": 11259,
+        "delta": 168
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 705,
+        "to_chars": 704,
+        "delta": -1
+      },
+      {
+        "component": "tools/Workflow/prose",
+        "from_chars": 3471,
+        "to_chars": 3567,
+        "delta": 96
       }
     ]
   }

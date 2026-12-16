@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T06:01:09.491146+00:00",
-  "total_versions": 490,
+  "generated_at": "2026-12-16T06:00:49.373212+00:00",
+  "total_versions": 491,
   "versions": [
     {
       "version": "1.0.0",
@@ -1961,6 +1961,10 @@
     {
       "version": "2.1.347",
       "release_date": "2026-12-14"
+    },
+    {
+      "version": "2.1.348",
+      "release_date": "2026-12-15"
     }
   ],
   "top_level_titles": {
