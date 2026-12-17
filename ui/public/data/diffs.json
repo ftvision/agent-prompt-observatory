@@ -10753,5 +10753,185 @@
         "delta": 96
       }
     ]
+  },
+  {
+    "from": "2.1.348",
+    "to": "2.1.349",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3992,
+        "to_chars": 3989,
+        "delta": -3
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4305,
+        "to_chars": 4302,
+        "delta": -3
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3881,
+        "to_chars": 3878,
+        "delta": -3
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 29882,
+        "to_chars": 29970,
+        "delta": 88
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3491,
+        "to_chars": 3488,
+        "delta": -3
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15098,
+        "to_chars": 15095,
+        "delta": -3
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 704,
+        "to_chars": 703,
+        "delta": -1
+      },
+      {
+        "component": "tools/Bash/prose",
+        "from_chars": 902,
+        "to_chars": 903,
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "from": "2.1.349",
+    "to": "2.1.350",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3989,
+        "to_chars": 3992,
+        "delta": 3
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4302,
+        "to_chars": 4305,
+        "delta": 3
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3878,
+        "to_chars": 3881,
+        "delta": 3
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 29970,
+        "to_chars": 29973,
+        "delta": 3
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3488,
+        "to_chars": 3491,
+        "delta": 3
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15095,
+        "to_chars": 15098,
+        "delta": 3
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 703,
+        "to_chars": 707,
+        "delta": 4
+      }
+    ]
+  },
+  {
+    "from": "2.1.350",
+    "to": "2.1.351",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3992,
+        "to_chars": 3990,
+        "delta": -2
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4305,
+        "to_chars": 4303,
+        "delta": -2
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3881,
+        "to_chars": 3879,
+        "delta": -2
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 29973,
+        "to_chars": 29971,
+        "delta": -2
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3491,
+        "to_chars": 3489,
+        "delta": -2
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15098,
+        "to_chars": 15096,
+        "delta": -2
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 707,
+        "to_chars": 705,
+        "delta": -2
+      }
+    ]
   }
 ]
