@@ -9649,12 +9649,12 @@
     "added_h1_sections": [],
     "removed_h1_sections": [],
     "added_subsections": {
+      "executing_actions_with_care": [
+        "Tone and style"
+      ],
       "system_prompt": [
         "Doing tasks",
         "System"
-      ],
-      "executing_actions_with_care": [
-        "Tone and style"
       ]
     },
     "removed_subsections": {},
@@ -10931,6 +10931,82 @@
         "from_chars": 707,
         "to_chars": 705,
         "delta": -2
+      }
+    ]
+  },
+  {
+    "from": "2.1.351",
+    "to": "2.1.352",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3990,
+        "to_chars": 3989,
+        "delta": -1
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4303,
+        "to_chars": 4302,
+        "delta": -1
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3879,
+        "to_chars": 3878,
+        "delta": -1
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 29971,
+        "to_chars": 30044,
+        "delta": 73
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3489,
+        "to_chars": 3488,
+        "delta": -1
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15096,
+        "to_chars": 15095,
+        "delta": -1
+      },
+      {
+        "component": "system_message/Environment",
+        "from_chars": 11259,
+        "to_chars": 11721,
+        "delta": 462
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 705,
+        "to_chars": 707,
+        "delta": 2
+      },
+      {
+        "component": "tools/Read/prose",
+        "from_chars": 793,
+        "to_chars": 914,
+        "delta": 121
+      },
+      {
+        "component": "tools/ReportFindings/schema",
+        "from_chars": 2762,
+        "to_chars": 2905,
+        "delta": 143
       }
     ]
   }
