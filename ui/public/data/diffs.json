@@ -11073,5 +11073,99 @@
         "delta": -4
       }
     ]
+  },
+  {
+    "from": "2.1.353",
+    "to": "2.1.354",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3988,
+        "to_chars": 3992,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4301,
+        "to_chars": 4305,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3877,
+        "to_chars": 3881,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 30895,
+        "to_chars": 30899,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3487,
+        "to_chars": 3491,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15094,
+        "to_chars": 15098,
+        "delta": 4
+      },
+      {
+        "component": "system_message/Environment",
+        "from_chars": 11755,
+        "to_chars": 11758,
+        "delta": 3
+      },
+      {
+        "component": "system_prompt/Context management",
+        "from_chars": 827,
+        "to_chars": 560,
+        "delta": -267
+      },
+      {
+        "component": "system_prompt/Environment",
+        "from_chars": 621,
+        "to_chars": 621,
+        "delta": 0
+      },
+      {
+        "component": "system_prompt/Harness",
+        "from_chars": 2772,
+        "to_chars": 3052,
+        "delta": 280
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 703,
+        "to_chars": 707,
+        "delta": 4
+      },
+      {
+        "component": "tools/Monitor/prose",
+        "from_chars": 6369,
+        "to_chars": 6342,
+        "delta": -27
+      },
+      {
+        "component": "user_message/system_reminder/0",
+        "from_chars": 579,
+        "to_chars": 579,
+        "delta": 0
+      }
+    ]
   }
 ]
