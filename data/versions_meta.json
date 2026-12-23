@@ -2233,5 +2233,20 @@
     "version": "2.1.354",
     "release_date": "2026-12-21",
     "sha": "e3dfaa6e7266a4e3be8f7823e68b43ce143113fb"
+  },
+  {
+    "version": "2.1.355",
+    "release_date": "2026-12-22",
+    "sha": "ed35785e1857266d70eaf714461b638070d507e3"
+  },
+  {
+    "version": "2.1.356",
+    "release_date": "2026-12-22",
+    "sha": "1a986baff0fe14559d7b29c14979bfe66ef70e9a"
+  },
+  {
+    "version": "2.1.357",
+    "release_date": "2026-12-23",
+    "sha": "2857024b94b35c0d72af0b1b43280faa1304324c"
   }
 ]

@@ -9649,12 +9649,12 @@
     "added_h1_sections": [],
     "removed_h1_sections": [],
     "added_subsections": {
+      "executing_actions_with_care": [
+        "Tone and style"
+      ],
       "system_prompt": [
         "Doing tasks",
         "System"
-      ],
-      "executing_actions_with_care": [
-        "Tone and style"
       ]
     },
     "removed_subsections": {},
@@ -11165,6 +11165,180 @@
         "from_chars": 579,
         "to_chars": 579,
         "delta": 0
+      }
+    ]
+  },
+  {
+    "from": "2.1.354",
+    "to": "2.1.355",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3992,
+        "to_chars": 3988,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4305,
+        "to_chars": 4301,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3881,
+        "to_chars": 3877,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 30899,
+        "to_chars": 30895,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3491,
+        "to_chars": 3487,
+        "delta": -4
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15098,
+        "to_chars": 15094,
+        "delta": -4
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 707,
+        "to_chars": 705,
+        "delta": -2
+      }
+    ]
+  },
+  {
+    "from": "2.1.355",
+    "to": "2.1.356",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3988,
+        "to_chars": 3992,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4301,
+        "to_chars": 4305,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3877,
+        "to_chars": 3881,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 30895,
+        "to_chars": 30899,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3487,
+        "to_chars": 3491,
+        "delta": 4
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15094,
+        "to_chars": 15098,
+        "delta": 4
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 705,
+        "to_chars": 704,
+        "delta": -1
+      }
+    ]
+  },
+  {
+    "from": "2.1.356",
+    "to": "2.1.357",
+    "added_h1_sections": [],
+    "removed_h1_sections": [],
+    "added_subsections": {},
+    "removed_subsections": {},
+    "reordered_h1s": [],
+    "added_tools": [],
+    "removed_tools": [],
+    "reordered_tools": false,
+    "added_xml_tags": [],
+    "removed_xml_tags": [],
+    "changed_components": [
+      {
+        "component": "agent_prompts/Explore",
+        "from_chars": 3992,
+        "to_chars": 3992,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/Plan",
+        "from_chars": 4305,
+        "to_chars": 4305,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/claude",
+        "from_chars": 3881,
+        "to_chars": 3881,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/claude-code-guide",
+        "from_chars": 30899,
+        "to_chars": 30899,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/general-purpose",
+        "from_chars": 3491,
+        "to_chars": 3491,
+        "delta": 0
+      },
+      {
+        "component": "agent_prompts/statusline-setup",
+        "from_chars": 15098,
+        "to_chars": 15098,
+        "delta": 0
+      },
+      {
+        "component": "system_prompt/System Prompt",
+        "from_chars": 704,
+        "to_chars": 707,
+        "delta": 3
       }
     ]
   }
